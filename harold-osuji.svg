@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-label="Harold Osuji â€” Senior Mobile Engineer">
+<defs><linearGradient id="ink"><stop stop-color="#80d6ff"/><stop offset=".5" stop-color="#9975ff"/><stop offset="1" stop-color="#d9a6ff"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#542bb2" stop-opacity=".43"/><stop offset="1" stop-color="#160e2e" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="348" rx="20" fill="#0b0a12"/><ellipse cx="962" cy="162" rx="420" ry="300" fill="url(#glow)"/>
+<g fill="none" stroke="url(#ink)" stroke-width="1.6" opacity=".72">
+<path d="M655 220 C790 240 830 8 953 149 S1120 372 1210 76"/>
+<path d="M655 222 C790 233 830 12 953 150 S1120 363 1210 80"/>
+<path d="M655 224 C790 226 830 16 953 151 S1120 354 1210 84"/>
+<path d="M655 226 C790 219 830 20 953 152 S1120 345 1210 88"/>
+<path d="M655 228 C790 212 830 24 953 153 S1120 336 1210 92"/>
+<path d="M655 230 C790 205 830 28 953 154 S1120 327 1210 96"/>
+<path d="M655 232 C790 198 830 32 953 155 S1120 318 1210 100"/>
+<path d="M655 234 C790 191 830 36 953 156 S1120 309 1210 104"/>
+<path d="M655 236 C790 184 830 40 953 157 S1120 300 1210 108"/>
+<path d="M655 238 C790 177 830 44 953 158 S1120 291 1210 112"/>
+<path d="M655 240 C790 170 830 48 953 159 S1120 282 1210 116"/>
+<path d="M655 242 C790 163 830 52 953 160 S1120 273 1210 120"/>
+<path d="M655 244 C790 156 830 56 953 161 S1120 264 1210 124"/>
+<path d="M655 246 C790 149 830 60 953 162 S1120 255 1210 128"/>
+<path d="M655 248 C790 142 830 64 953 163 S1120 246 1210 132"/>
+<path d="M655 250 C790 135 830 68 953 164 S1120 237 1210 136"/>
+<path d="M655 252 C790 128 830 72 953 165 S1120 228 1210 140"/>
+<path d="M655 254 C790 121 830 76 953 166 S1120 219 1210 144"/>
+<path d="M655 256 C790 114 830 80 953 167 S1120 210 1210 148"/>
+<path d="M655 258 C790 107 830 84 953 168 S1120 201 1210 152"/>
+<path d="M655 260 C790 100 830 88 953 169 S1120 192 1210 156"/>
+<path d="M655 262 C790 93 830 92 953 170 S1120 183 1210 160"/>
+<path d="M655 264 C790 86 830 96 953 171 S1120 174 1210 164"/>
+<path d="M655 266 C790 79 830 100 953 172 S1120 165 1210 168"/>
+<path d="M655 268 C790 72 830 104 953 173 S1120 156 1210 172"/>
+<path d="M655 270 C790 65 830 108 953 174 S1120 147 1210 176"/>
+<path d="M655 272 C790 58 830 112 953 175 S1120 138 1210 180"/>
+<path d="M655 274 C790 51 830 116 953 176 S1120 129 1210 184"/>
+<path d="M655 276 C790 44 830 120 953 177 S1120 120 1210 188"/>
+<path d="M655 278 C790 37 830 124 953 178 S1120 111 1210 192"/>
+<path d="M655 280 C790 30 830 128 953 179 S1120 102 1210 196"/>
+<path d="M655 282 C790 23 830 132 953 180 S1120 93 1210 200"/>
+<path d="M655 284 C790 16 830 136 953 181 S1120 84 1210 204"/>
+<path d="M655 286 C790 9 830 140 953 182 S1120 75 1210 208"/>
+<path d="M655 288 C790 2 830 144 953 183 S1120 66 1210 212"/>
+<path d="M655 290 C790 -5 830 148 953 184 S1120 57 1210 216"/>
+<path d="M655 292 C790 -12 830 152 953 185 S1120 48 1210 220"/>
+<path d="M655 294 C790 -19 830 156 953 186 S1120 39 1210 224"/>
+<path d="M655 296 C790 -26 830 160 953 187 S1120 30 1210 228"/>
+<path d="M655 298 C790 -33 830 164 953 188 S1120 21 1210 232"/>
+<path d="M655 300 C790 -40 830 168 953 189 S1120 12 1210 236"/>
+<path d="M655 302 C790 -47 830 172 953 190 S1120 3 1210 240"/>
+</g><g font-family="Arial,Helvetica,sans-serif" fill="#faf8ff">
+<text x="58" y="81" fill="#c4acff" font-size="20" letter-spacing="4" font-weight="bold">SENIOR MOBILE ENGINEER</text>
+<text x="52" y="178" font-weight="bold" font-size="92" letter-spacing="-4">Harold Osuji<tspan fill="#bb9eff">.</tspan></text>
+<text x="58" y="238" font-size="24">Mobile Engineering Â· Mobile Security Â· AI Systems</text>
+<text x="58" y="291" fill="#b8afcb" font-size="20">Building software since 2018</text></g></svg>
