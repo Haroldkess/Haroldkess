@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-label="Harold Osuji â€” Senior Mobile Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="348" viewBox="0 0 1200 348" role="img" aria-label="Harold Osuji — Senior Mobile Engineer">
 <defs><linearGradient id="ink"><stop stop-color="#80d6ff"/><stop offset=".5" stop-color="#9975ff"/><stop offset="1" stop-color="#d9a6ff"/></linearGradient>
 <radialGradient id="glow"><stop stop-color="#542bb2" stop-opacity=".43"/><stop offset="1" stop-color="#160e2e" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="348" rx="20" fill="#0b0a12"/><ellipse cx="962" cy="162" rx="420" ry="300" fill="url(#glow)"/>
@@ -48,5 +48,5 @@
 </g><g font-family="Arial,Helvetica,sans-serif" fill="#faf8ff">
 <text x="58" y="81" fill="#c4acff" font-size="20" letter-spacing="4" font-weight="bold">SENIOR MOBILE ENGINEER</text>
 <text x="52" y="178" font-weight="bold" font-size="92" letter-spacing="-4">Harold Osuji<tspan fill="#bb9eff">.</tspan></text>
-<text x="58" y="238" font-size="24">Mobile Engineering Â· Mobile Security Â· AI Systems</text>
+<text x="58" y="238" font-size="24">Mobile Engineering · Mobile Security · AI Systems</text>
 <text x="58" y="291" fill="#b8afcb" font-size="20">Building software since 2018</text></g></svg>
