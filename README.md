@@ -19,7 +19,7 @@ I founded [VigorTech](https://vigortech.org/) and work with teams from architect
 
 I created and maintain **[Flutter Mobile Security Kit](https://pub.dev/packages/flutter_mobile_security_kit)**, an open-source Flutter package for Android and iOS. It combines biometric authentication, session locking, secure token storage and certificate pinning.
 
-[Try the demo](https://github.com/Haroldkess/flutter_mobile_security_kit/tree/main/example) by sending the app to the background during authentication. When you return, the invoice stays hidden even if the earlier prompt succeeds. [View the source](https://github.com/Haroldkess/flutter_mobile_security_kit).
+[Try the browser simulation](https://portfolio-ef18c.web.app/security-kit/). Unlock the sample invoice and switch on maintenance. The invoice disappears and restoring access requires a new unlock. [Read the case study](https://portfolio-ef18c.web.app/security-case/) · [View the source](https://github.com/Haroldkess/flutter_mobile_security_kit).
 
 I’ve implemented biometric sign-in, two-factor authentication, secure storage and API access controls. My work also covers certificate pinning, app integrity checks, jailbreak detection, app hardening and release switches.
 
