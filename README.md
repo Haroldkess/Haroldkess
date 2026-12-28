@@ -17,6 +17,8 @@ I founded [VigorTech](https://vigortech.org/) and work with teams from architect
 
 ## Mobile security
 
+**[Flutter Mobile Security Kit](https://github.com/Haroldkess/flutter_mobile_security_kit)** is my open-source example of protecting a sensitive screen. Try the sample invoice, background the app during authentication and see how the session rejects a late unlock. The package also includes secure token storage and HTTPS origin checks.
+
 I’ve implemented biometric sign-in, two-factor authentication, secure storage and API access controls. My work also covers certificate pinning, app integrity checks, jailbreak detection, app hardening and release switches.
 
 [Explore the mobile security projects in my archive](https://portfolio-ef18c.web.app/explore.html?v=security1)
